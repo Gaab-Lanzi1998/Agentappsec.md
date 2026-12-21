@@ -1,0 +1,55 @@
+import hashlib
+    import hmac
+    import os
+    import sqlite3
+    from contextlib import closing
+
+    ITERACOES_PBKDF2 = 600_000
+    ALGORITMO = "sha256"
+    CAMINHO_BANCO = "banco_de_dados.db"
+
+    def _hash_senha(senha, salt=None):
+        salt = salt or os.urandom(16)
+        digest = hashlib.pbkdf2_hmac(
+            ALGORITMO, senha.encode("utf-8"), salt, ITERACOES_PBKDF2
+        )
+        return digest.hex(), salt.hex()
+
+    def _conferir_senha(senha, hash_hex, salt_hex):
+        try:
+            sal = bytes.fromhex(salt_hex)
+            esperado = bytes.fromhex(hash_hex)
+        except (TypeError, ValueError):
+            return False
+        calculado = hashlib.pbkdf2_hmac(
+            ALGORITMO, senha.encode("utf-8"), sal, ITERACOES_PBKDF2
+        )
+        return hmac.compare_digest(calculado, esperado)
+
+    def criar_usuario(conexao, username, senha):
+        hash_hex, salt_hex = _hash_senha(senha)
+        conexao.execute(
+            "INSERT INTO usuarios (username, password_hash, password_salt) VALUES (?, ?, ?)",
+            (username, hash_hex, salt_hex),
+        )
+
+    def fazer_login(usuario, senha):
+        if not isinstance(usuario, str) or not isinstance(senha, str):
+            return "Acesso Negado."
+
+        with closing(sqlite3.connect(CAMINHO_BANCO)) as conexao:
+            cursor = conexao.cursor()
+            cursor.execute(
+                "SELECT password_hash, password_salt FROM usuarios WHERE username = ?",
+                (usuario,),
+            )
+            linha = cursor.fetchone()
+
+        if linha is None:
+            return "Acesso Negado."
+
+        hash_hex, salt_hex = linha
+        if _conferir_senha(senha, hash_hex, salt_hex):
+            return "Acesso Permitido!"
+
+        return "Acesso Negado."

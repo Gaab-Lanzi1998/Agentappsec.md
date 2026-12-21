@@ -1,0 +1,12 @@
+test_entrada_altera_consulta_na_versao_vulneravel (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_entrada_altera_consulta_na_versao_vulneravel) ... ok
+test_entrada_sql_na_senha_e_tratada_como_dado (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_entrada_sql_na_senha_e_tratada_como_dado) ... ok
+test_entrada_sql_no_usuario_e_tratada_como_dado (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_entrada_sql_no_usuario_e_tratada_como_dado) ... ok
+test_login_legitimo_na_versao_corrigida (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_login_legitimo_na_versao_corrigida) ... ok
+test_login_legitimo_na_versao_vulneravel (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_login_legitimo_na_versao_vulneravel) ... ok
+test_senha_errada_e_negada_na_versao_corrigida (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_senha_errada_e_negada_na_versao_corrigida) ... ok
+test_usuario_inexistente_e_negado (test_sql_injection.TesteSqlInjectionEmLaboratorio.test_usuario_inexistente_e_negado) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.154s
+
+OK

@@ -1,0 +1,1 @@
+Um servido meu, de do ubuntu, exposto a internet. Tenho acesso admim por SSH. Não recebi alertas nem observei comportamento estranho; quero fazer uma avaliação, porém sou iniciante em segurança.

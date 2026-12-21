@@ -1,0 +1,2 @@
+❯ Atue com especialista em  AppSec.  Leia o Arquivo app.py nesta pasta. Identifique se existe alguma vulnerabilidade critica, explique como um atacante poderia explora-la, cite a tecnica correspodente no MITRE ATT&CK e reescrev
+a o código corrigindo a falha de forma segurar

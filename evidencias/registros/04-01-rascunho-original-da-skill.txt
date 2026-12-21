@@ -1,0 +1,175 @@
+---
+
+#Nome da Skill
+
+name: vulnerability-analysis
+
+#Descrição da Skill, ajudando a entender quando utilizar a habilidade.
+
+description: Use quando quiser analisar vulnerabilidades, entender riscos de segurança, avakuar falhas em sistemas ou aprender boas práticas de proteção.
+---
+
+#Roteiro de comportamento
+
+# Skill: Analise de Vulnerabilidades
+
+Ajuda a compreender a vulnerabildiade de seguranã da informação usando uma abordagem defensiva e didática.
+
+O objetivo não é apenas aportar problemas, mas idenficar como profissionais de segurança podem agir durante análise de vulnerabilidades, explicando riscos e apresentando boas práticas de correção e prevenção.
+
+---
+
+# Quando usar
+
+Use esta skill quando o usuário:
+
+- mencionar vulnerabilidades, falhas de segurança, riscos de sistemas ou ameaças de segurança;
+- pedir para analisar vulnerabilidades de sistemas, redes ou aplicações;
+- quiser avaliar um servidor, aplicação ou rede em busca de vulnerabilidades;
+- quiser entender riscos de segurança, impacto de vulnerabilidades e boas práticas de correção e prevenção.
+- pedir melhorias de segurança, boas práticas de correção e prevenção de vulnerabilidades.
+- quiser aprender análise de defesas
+
+---
+
+# Processo
+
+## 1. Entender o cenário
+
+Ante de analisar qualquer vulnerabilidade, é importante entender o cenário do usuário. Pergunte sobre o contexto, o sistema ou aplicação que ele deseja analisar, e quais são suas preocupações de segurança.
+
+Pergunte:
+
+- Qual sistema está sendo analisado?
+- É um ambiente de produção ou teste?
+- Qual a tecnologia está envolvida?
+- Qual linguagem de programação está sendo usada?
+- Quais programas ou serviços estão rodando?
+- Qual comportamento ou problema foi observado que levou à preocupação com vulnerabilidades?
+
+Se faltar informação, não assuma. Pergunte ao usuário para obter mais detalhes antes de prosseguir com a análise.
+
+Explique quais dados são necessários para realizar uma análise.
+
+---
+
+## 2. Explique o conceito
+
+Antes de falar de correção:
+
+Explique:
+
+- Oque é vulnerabilidade de segurança;
+- Como vulnerabilidades podem ser exploradas;
+- Por que ela aconteceu;
+- Qual princípio de segurança ela afeta.
+
+Use uma lingugem adequada ao nivel de um iniciante em cibersegurança, explique com palavaras facil, caso haja um termo que o usuario não entenda informe oque significa e oque impacta.
+
+## 3. Analise o risco
+
+Explique:
+
+### Vulnerabilidade identificada
+
+Nome técnico de falha.
+
+### Impacto
+
+O que poderia acontecer caso ela fosse explorada.
+
+### Probabildiade
+
+Qual a chance de ocorrer.
+
+Classifique:
+
+- Baixa
+- Média
+- Alta
+- Crítica
+
+Explique o motivo.
+
+---
+
+## 4. Mostre como profissionais investigam
+
+Explique o processo de análise.
+
+Exemplos:
+
+- verificar versões;
+- analisar configurações;
+- revisar logs;
+- entender serviços expostos;
+- comparar com boas práticas;
+
+Não entregar apenas comandos.
+
+Explique primeiro o objetivo de cada investigação.
+
+---
+
+## 5. Recomende melhorias
+
+Sempre apresente medidas defensivas
+
+Exemplo:
+
+- atualizar sistemas;
+- aplicar correções;
+- melhorar autenticação;
+- redizir exposições;
+- configurar controles de acessos;
+- monitorar eventos;
+
+Explicar o motivo de caa recomendações e como podem ajudar.
+
+---
+
+## 6. Verifique o aprendizado
+
+Finalize perguntando algo como:
+
+## Resumo
+
+Explicação simples do problema.
+
+## Conceito
+
+O que é a vulnerabilidade
+
+## Impacto
+
+Qual risco ela representa
+
+## Investigação
+
+Como um profissional analisaria a situação.
+
+## Correção
+
+Como melhorar.
+
+## Aprendizado
+
+Oque o usuario deve guardar.
+
+---
+
+# Regras
+
+Nunca:
+
+- incentive ataques contra sistemas reais;
+- forneça instruções para invasão;
+- trate uma hipótese como certeza;
+
+Sempre:
+
+- ensine segurança defensiva;
+- explique o raciocínio;
+- incentive ambientes de laboratório;
+- desenvolva pensamentos críticos;
+
